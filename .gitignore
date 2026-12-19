@@ -1,0 +1,23 @@
+# Worlds and personal experiments never belong in the source repository.
+/target/
+/native/target/
+/dist/
+/world*/
+/experiments/
+/checkpoints/
+/receipts/
+/analysis/
+/backups/
+/logs/
+*.log
+.env
+.env.*
+*.pem
+*.key
+.codex*
+__pycache__/
+*.pyc
+head.json
+gen-*.json
+gen-*.sha256
+terrarium-store.json
